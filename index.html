@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskFlow — Vazifalar ro'yxati</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>TaskFlow</h1>
+      <p class="subtitle">Bugungi vazifalaringizni boshqaring</p>
+    </header>
+
+    <form id="todo-form" class="todo-form">
+      <input type="text" id="todo-input" placeholder="Yangi vazifa qo'shish..." autocomplete="off">
+      <select id="priority-select">
+        <option value="low">Past</option>
+        <option value="medium" selected>O'rta</option>
+        <option value="high">Yuqori</option>
+      </select>
+      <button type="submit" class="add-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+    </form>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">Hammasi</button>
+      <button class="filter-btn" data-filter="active">Faol</button>
+      <button class="filter-btn" data-filter="completed">Bajarilgan</button>
+    </div>
+
+    <ul id="todo-list" class="todo-list"></ul>
+
+    <div class="empty-state" id="empty-state">
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+      <p>Vazifalar yo'q. Birinchisini qo'shing!</p>
+    </div>
+
+    <footer class="app-footer">
+      <span id="items-left">0 ta vazifa qoldi</span>
+      <button id="clear-completed">Bajarilganlarni tozalash</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
